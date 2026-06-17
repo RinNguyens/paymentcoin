@@ -1,0 +1,11 @@
+# Sanctioned / blocked payer addresses — one per line.
+# Lines starting with # are comments. Case-insensitive. Supports any chain
+# address format (ETH 0x…, BTC bc1…, SOL base58…).
+#
+# Populate this to reject payments from sanctioned or known-fraudulent senders.
+# Get the OFAC SDN digital-currency addresses from:
+#   https://sanctionslistservice.ofac.treas.gov/
+# (download SDN advanced CSV → extract "Digital Currency Address" rows).
+#
+# Example (uncomment to test):
+# 0x0000000000000000000000000000000000000000
